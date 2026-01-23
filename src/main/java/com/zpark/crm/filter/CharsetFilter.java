@@ -24,8 +24,9 @@ public class CharsetFilter extends HttpFilter {
         req.setCharacterEncoding("UTF-8");
         //2. 设置响应字符编码
         res.setCharacterEncoding("UTF-8");
-        res.setContentType("text/json;charset=UTF-8");
+        // res.setContentType("text/json;charset=UTF-8");
         //3. 继续执行下一个过滤器
         chain.doFilter(req, res);
     }
 }
+

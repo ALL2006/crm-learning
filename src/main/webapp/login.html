@@ -120,7 +120,7 @@
                             username: this.employeeNo,
                             password: this.password
                         }
-                        const res = await axios.post('/auth/login', Qs.stringify(param));
+                        const res = await axios.post('auth/login', Qs.stringify(param));
                         if (res.data.code == 1) {
                             // 登录成功
                         }else{
@@ -131,7 +131,7 @@
                             return;
                         }
 
-                        const loginUser = await axios.get("/auth/getLoginUser");
+                        const loginUser = await axios.get("auth/getLoginUser");
                         console.log(loginUser)
                         var currentUser = {
                             no: loginUser.data.data.employeeNo,
